@@ -1,0 +1,14 @@
+{
+  "name": "@sms-school/ubg-svg",
+  "version": "1.0.0",
+  "description": "SVG assets for ubg-svg",
+  "main": "task4z-catclass.svg",
+  "files": [
+    "task4z-catclass.svg"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com"
+  },
+  "license": "Unlicense"
+}
